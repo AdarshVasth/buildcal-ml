@@ -1,0 +1,28 @@
+{
+  "train_rows": 4000,
+  "calibration_rows": 1500,
+  "test_rows": 1500,
+  "confidence_cutoff": 0.8,
+  "metrics": [
+    {
+      "model": "Raw forest",
+      "brier": 0.1793875773932537,
+      "log_loss": 0.5376459682446751,
+      "accuracy": 0.74,
+      "ece_10_bins": 0.03882705877317367,
+      "retained": 445,
+      "coverage": 0.2966666666666667,
+      "retained_error": 0.1348314606741573
+    },
+    {
+      "model": "Sigmoid calibrated",
+      "brier": 0.18010634874144799,
+      "log_loss": 0.5409921091129087,
+      "accuracy": 0.7426666666666667,
+      "ece_10_bins": 0.051198166394128435,
+      "retained": 686,
+      "coverage": 0.4573333333333333,
+      "retained_error": 0.15306122448979592
+    }
+  ]
+}
